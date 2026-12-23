@@ -44,7 +44,7 @@
     {
       "id": "server-audit",
       "title": "Аудит серверів",
-      "description": "Входи, користувачі, час, профілі, повідомлення та інвентаризація.",
+      "description": "Входи, користувачі, час, профілі, повідомлення, інвентаризація та Windows IOC Scanner.",
       "toolIds": [
         "failed-logons",
         "local-user-logons",
@@ -53,7 +53,8 @@
         "clear-profile-caches",
         "send-user-message",
         "user-profile-storage-report",
-        "audit-1c-file-bases"
+        "audit-1c-file-bases",
+        "windows-ioc"
       ]
     },
     {
@@ -127,7 +128,7 @@
     {
       "id": "server-audit",
       "title": "Аудит серверів",
-      "description": "Журнали, користувачі, профілі, час, повідомлення та інвентаризація.",
+      "description": "Журнали, користувачі, профілі, час, повідомлення, інвентаризація та Windows IOC Scanner.",
       "toolIds": [
         "failed-logons",
         "local-user-logons",
@@ -136,7 +137,8 @@
         "clear-profile-caches",
         "send-user-message",
         "user-profile-storage-report",
-        "audit-1c-file-bases"
+        "audit-1c-file-bases",
+        "windows-ioc"
       ]
     },
     {
@@ -817,6 +819,32 @@
         "аудит rdp",
         "csv",
         "html"
+      ]
+    },
+    {
+      "id": "windows-ioc",
+      "title": "Windows IOC Scanner",
+      "description": "Перевірити індикатори компрометації локально або через відкриті PSSession. Переглянути історію та обмеження.",
+      "path": "Scripts/Reports/Start-WindowsIOC.ps1",
+      "requiresAdmin": true,
+      "labels": [
+        "ADMIN",
+        "SAFE",
+        "INTERACTIVE",
+        "CREATES REPORTS"
+      ],
+      "keywords": [
+        "ioc",
+        "безпека",
+        "компрометація",
+        "зараження",
+        "перевірка серверів",
+        "индикаторы",
+        "сканер",
+        "security",
+        "deephash",
+        "офлайн",
+        "історія"
       ]
     }
   ]
